@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Symptom → Doctor Mapper</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Find the right specialist for your symptoms</h1>
+        <p class="tagline">
+          Type symptoms, pick from suggestions, and get mapped to a doctor &
+          clinic.
+        </p>
+      </header>
+
+      <section class="input-card">
+        <label for="symptom-input">Enter symptoms</label>
+        <div class="chip-input">
+          <input
+            id="symptom-input"
+            type="text"
+            placeholder="e.g., fever, dry cough, fatigue"
+          />
+          <button id="add-btn" class="btn">Add</button>
+        </div>
+        <div id="suggestions" class="suggestions"></div>
+        <div id="chips" class="chips"></div>
+        <div class="actions">
+          <button id="predict-btn" class="btn primary">Find Doctors</button>
+          <button id="clear-btn" class="btn ghost">Clear</button>
+        </div>
+        <p class="note">
+          Tip: Start typing to see auto-suggestions. Press Enter to add the
+          highlighted one.
+        </p>
+      </section>
+
+      <section id="results" class="results hidden">
+        <h2>Recommended specialists & doctors</h2>
+        <div id="results-list"></div>
+      </section>
+
+      <footer>
+        <p class="disclaimer">
+          This tool is for educational purposes and not a medical diagnosis. For
+          emergencies, call your local emergency number.
+        </p>
+      </footer>
+    </div>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

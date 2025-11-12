@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+.env
+.venv/
+venv/
+env/
+*.db
+
+# Flask
+instance/
+*.log
+
+# Models and datasets
+/models/
+*.csv
+/data/*.csv
+
+# Jupyter / IPython
+.ipynb_checkpoints
+
+# VS Code
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
+Desktop.ini
